@@ -1,26 +1,28 @@
 <p align="center">
-  <img src="https://github.com/frith-app/.github-private/raw/main/profile/frith-banner.svg" alt="Frith: a private, self-hosted AI workspace. Chat, images and code, on hardware you own." width="100%">
+  <img src="https://raw.githubusercontent.com/shiel-app/shiel-app/main/docs/assets/shiel-banner.svg" alt="Shiel: a private, self-hosted AI workspace. Chat, images and code, on hardware you own." width="100%">
 </p>
 
-> **frith** /frɪθ/ *noun · Old English*: peace, protection, sanctuary.
+> **shiel** /ʃiːl/ *noun · Scots*: shelter, refuge, protection.
 
-# Frith
+# Shiel
 
 **An AI workspace that lives on your own hardware.** Chat, image generation and a coding agent in one
 installable app, running a local model on a computer you own and shared with the few people you choose. Your
 conversations stay on your machine; only the web searches, pages and connectors you use reach the internet.
 
 <p>
-  <a href="https://github.com/frith-app/frith-app"><b>Get Frith →</b></a> ·
-  <a href="https://github.com/frith-app/frith-app#quick-start">Quick start</a> ·
-  <a href="https://github.com/frith-app/frith-app/blob/main/docs/linux.md">Linux guide</a> ·
-  <a href="https://github.com/frith-app/frith-app/blob/main/DESIGN.md">Design system</a>
+  <a href="https://github.com/shiel-app/shiel-app"><b>Get Shiel →</b></a> ·
+  <a href="https://shiel.app">shiel.app</a> ·
+  <a href="https://docs.shiel.app">docs.shiel.app</a> ·
+  <a href="https://github.com/shiel-app/shiel-app#quick-start">Quick start</a> ·
+  <a href="https://github.com/shiel-app/shiel-app/blob/main/docs/linux.md">Linux guide</a> ·
+  <a href="https://github.com/shiel-app/shiel-app/blob/main/DESIGN.md">Design system</a>
 </p>
 
-## Why Frith
+## Why Shiel
 
 - 🔒 **Private by default.** The model, your chats and your files never leave your machine.
-- ⚡ **One-click setup.** Frith checks your hardware, picks a model that fits, downloads it and opens in chat.
+- ⚡ **One-click setup.** Shiel checks your hardware, picks a model that fits, downloads it and opens in chat.
 - 🧰 **Chat, Image and Code, together.** One app, one set of accounts, one consistent interface.
 - 👥 **Made for a small group.** Everyone gets their own chats, memories, connectors, gallery and API key.
 - 🪶 **Plain and small.** A Python server and plain HTML, CSS and JavaScript. No build step, no framework.
@@ -50,16 +52,16 @@ conversations stay on your machine; only the web searches, pages and connectors 
 No `sudo`, no Homebrew, no manual Python setup.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/frith-app/frith-app/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/shiel-app/shiel-app/main/install.sh | bash
 ```
 
 On Windows, use PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/frith-app/frith-app/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/shiel-app/shiel-app/main/install.ps1 | iex
 ```
 
-Or download **Frith Desktop** and click *Set up this computer*.
+Or download **Shiel Desktop** and click *Set up this computer*.
 
 </details>
 
@@ -70,7 +72,9 @@ Or download **Frith Desktop** and click *Set up this computer*.
 
 | Repository | What it is |
 |---|---|
-| [**frith-app**](https://github.com/frith-app/frith-app) | The Frith app: server, web UI, installers and desktop client |
+| [**shiel-app**](https://github.com/shiel-app/shiel-app) | The Shiel app: server, web UI, installers and desktop client |
+| [**shiel.app**](https://shiel.app) | The website |
+| [**docs.shiel.app**](https://docs.shiel.app) | The documentation |
 
 </details>
 
@@ -79,14 +83,14 @@ Or download **Frith Desktop** and click *Set up this computer*.
 
 &nbsp;
 
-- **Try it and tell us what broke.** [Open an issue](https://github.com/frith-app/frith-app/issues).
-- **Send a pull request.** Read the [contributing notes](https://github.com/frith-app/frith-app#contributing) first.
+- **Try it and tell us what broke.** [Open an issue](https://github.com/shiel-app/shiel-app/issues).
+- **Send a pull request.** Read the [contributing notes](https://github.com/shiel-app/shiel-app#contributing) first.
   The short version: stay dependency-light, follow the design system, add tests.
 - **Report a vulnerability** privately through
-  [security advisories](https://github.com/frith-app/frith-app/security/advisories/new), not a public issue.
+  [security advisories](https://github.com/shiel-app/shiel-app/security/advisories/new), not a public issue.
 
 </details>
 
-<sub>Frith is [MIT licensed](https://github.com/frith-app/frith-app/blob/main/LICENSE). It runs on
+<sub>Shiel is [MIT licensed](https://github.com/shiel-app/shiel-app/blob/main/LICENSE). It runs on
 [llama.cpp](https://github.com/ggml-org/llama.cpp) and [Qwen](https://github.com/QwenLM), and renders images with
 [Draw Things](https://drawthings.ai) and [ComfyUI](https://github.com/comfyanonymous/ComfyUI).</sub>
